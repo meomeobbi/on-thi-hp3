@@ -108,8 +108,6 @@ button{font:inherit;cursor:pointer;min-height:44px}
 .ans strong{color:#0d2a6b}
 .ans .cmd{color:var(--orange)}
 .ans em{color:var(--muted)}
-.tip{margin-top:16px;background:var(--orange-soft);border-radius:12px;padding:11px 14px;
-  font-size:13.5px;line-height:1.55;color:#7a3a08}
 .bottombar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(255,255,255,.94);
   backdrop-filter:blur(8px);border-top:1.5px solid var(--line);
   padding:10px 12px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
@@ -202,7 +200,6 @@ function show(so,scroll){
       +'<button class="toggle" type="button" data-i="'+i+'" aria-expanded="false">👁 Hiện đáp án câu '+c.n+'</button>'
       +'<div class="ans" id="ans'+i+'">'+c.a+'</div></section>';
   });
-  h+='<p class="tip"><b>Mẹo thi vấn đáp:</b> mở đầu nêu số lượng ý trước (ví dụ “gồm 11 chế độ…”, “3 chức năng…”) rồi mới kể từng ý — chấm theo ý. Câu thực hành: hô khẩu lệnh rõ, dứt khoát; dự lệnh kéo dài, động lệnh dứt khoát.</p>';
   detail.innerHTML=h;
   renderGrid();
   document.getElementById('btnPrev').addEventListener('click',function(){step(-1);});
